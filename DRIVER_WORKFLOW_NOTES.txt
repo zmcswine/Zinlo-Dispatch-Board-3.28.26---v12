@@ -1,0 +1,14 @@
+Driver workflow upgrade included:
+- Pickup step now requires:
+  - trailer/load photo
+  - BOL photo
+  - full name of shipper contact who loaded driver
+  - pickup notes
+- Delivery step now requires:
+  - signed POD photo
+  - full name of receiver
+  - delivery notes
+- Broker email + broker cell phone fields added to Dispatch Board load creation.
+- Automatic broker notification is supported through VITE_NOTIFICATION_WEBHOOK_URL.
+  Your webhook/serverless endpoint should accept POST JSON and handle email + SMS sending.
+- Without the webhook configured, the app saves the workflow event and prepares mailto/sms draft links instead of true auto-send.
